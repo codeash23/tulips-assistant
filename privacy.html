@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100c18">
+  <meta name="description" content="Privacy Policy for Tulip’s Assistant, a Discord bot.">
+  <title>Privacy Policy | Tulip’s Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Tulip’s Assistant</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article class="document">
+      <h1>Privacy Policy</h1>
+      <p class="draft">Effective date: December 13, 2026.</p>
+      <p>Tulip’s Development operates Tulip’s Assistant. The bot operates exclusively in servers approved by Tulip’s Development. This policy covers data the bot processes in Discord and data processed when you visit this website.</p>
+      <section>
+        <h2>What the bot processes</h2>
+        <ul>
+          <li><strong>Discord account and server information.</strong> The bot uses Discord user, server, channel, role, and message IDs, and accesses profile information, membership, permissions, role changes, nicknames, and voice channel state to run commands and manage servers.</li>
+          <li><strong>Messages and command inputs.</strong> The bot reads message content for prefix commands, Automod checks, message utilities, and enabled event logging. It can process attachments, quoted text, avatars, and image URLs when used by media commands.</li>
+          <li><strong>Moderation and access records.</strong> The bot stores cases, warnings, ban and nickname settings, reasons, enforcement status, Automod strikes and exemptions, role snapshots and changes, permissions and access grants, and audit records. These can include identifiers for both the affected member and the person who took the action.</li>
+          <li><strong>Preferences and scheduled actions.</strong> The bot stores server configuration, voice request preferences, movement records, and scheduled jobs. Reminders can include text supplied by the person creating them. Command usage totals are stored by command name.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Privileged Discord intents</h2>
+        <p>The bot requests <strong>Message Content</strong> for prefix commands and features that need to read messages, and <strong>Server Members</strong> for member lookups, membership events, and role and nickname tools. The bot uses voice state to work with channel membership and move requests.</p>
+      </section>
+      <section>
+        <h2>Who receives data</h2>
+        <p>Discord delivers events and receives commands from the bot to carry out actions, post replies and logs, send reminders, and publish media results. When server event logging is enabled, users with access to the configured log channel can see event details. Edit logs can include excerpts from before and after the edit. Delete event logs can include author, channel, and message IDs.</p>
+        <p>Media tools process images in memory on the bot host and send generated media back through Discord. They can retrieve media from Discord’s CDN, supported Wikimedia image URLs, or public image hosts for eligible expression imports. An image host receives the request for the selected URL and technical connection information from the bot host.</p>
+        <p>This static site uses no scripts, forms, analytics, or remote fonts. When this site is hosted on GitHub Pages, GitHub processes website requests under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Discord describes its own processing in the <a href="https://discord.com/privacy">Discord Privacy Policy</a>.</p>
+      </section>
+      <section>
+        <h2>Storage and retention</h2>
+        <p>The bot stores persistent records in a SQLite database hosted by <a href="https://servarica.com/">Servarica</a> in Canada. Tulip’s Development has authorized one administrator to access the production host and database. Local database copies and operational logs exist. The application can log errors, and message cache activity can log channel IDs. Their retention schedules and any automated or hosting-provider backups remain unconfirmed.</p>
+        <ul>
+          <li>Eligible deleted messages and previous versions of edited messages can be returned through snipe commands in their channel for up to 10 minutes. The commands require permission to view the channel, read its history, and manage messages. A reply can repost that text in the channel. This cache is held in memory. Expired entries are removed when checked or swept on a later write.</li>
+          <li>Role departure snapshots, role change history, and related restoration records are subject to a 30-day cleanup rule. An individual role snapshot can become unusable before cleanup.</li>
+          <li>Scheduled job payloads are cleared when the job reaches its final state. The worker removes finished job rows after seven days.</li>
+          <li>Moderation history, server settings, and many authorization and audit records have no general automatic deletion schedule. Moderation records can be removed manually by a database administrator. Temporary access ends at its configured expiry, while records of that access and related audits can remain.</li>
+        </ul>
+        <p>Discord messages and logs posted by the bot are separate copies. Their retention depends on how those messages are managed in Discord.</p>
+      </section>
+      <section>
+        <h2>Data requests and server removal</h2>
+        <p>The operator handles corrections and deletion requests manually. Removing the bot from a server does not automatically erase its stored records. For privacy inquiries and requests to correct or delete data, join the <a href="https://discord.gg/C4VKeq42g">official Discord support server</a> and ask for a private channel or ticket with Tulip’s Development before sharing identifying details. See <a href="support.html">Support and data deletion</a> for what to include.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Tulip’s Assistant · Discord bot</span>
+      <nav aria-label="Footer navigation">
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
